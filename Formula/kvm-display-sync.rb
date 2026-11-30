@@ -1,8 +1,8 @@
 class KvmDisplaySync < Formula
   desc "Keep the Mac desktop layout in sync with a monitor's KVM switch"
   homepage "https://github.com/luff-llc/kvm-display-sync"
-  url "https://github.com/luff-llc/kvm-display-sync/releases/download/v0.1.1/KVM-Display-Sync-0.1.1-source.zip"
-  sha256 "8b94ec57f4aab038bbda9ecc84537f8aea4d754cda91899f9581aaefe8f9e7ec"
+  url "https://github.com/luff-llc/kvm-display-sync/releases/download/v0.1.2/KVM-Display-Sync-0.1.2-source.zip"
+  sha256 "8d6a21f8746b883529726252470fdeee9f45928ef8ba06d0125d3110c61f58aa"
   license "MIT"
 
   depends_on xcode: ["26.0", :build]

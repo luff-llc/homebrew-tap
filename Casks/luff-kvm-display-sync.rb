@@ -1,6 +1,6 @@
 cask "luff-kvm-display-sync" do
-  version "0.1.1"
-  sha256 "1e4a51f9627291fb673557fd94c77a6e8a4074a78ed964819c2d5d93de31b517"
+  version "0.1.2"
+  sha256 "c019d8b6c0ac6924babdebeb0f2d8d02b92fc74398750245309851faecf83ce4"
 
   url "https://github.com/luff-llc/kvm-display-sync/releases/download/v#{version}/KVM-Display-Sync-#{version}-macOS-arm64.zip"
   name "KVM Display Sync by LUFF"
