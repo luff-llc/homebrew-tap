@@ -1,8 +1,8 @@
 class Devdisk < Formula
   desc "Explain and reclaim disk space used by local development"
   homepage "https://github.com/luff-llc/devdisk"
-  url "https://github.com/luff-llc/devdisk/archive/refs/tags/v0.10.1.tar.gz"
-  sha256 "11757ca9dcb6b197be7de97d92d3d5ad0a4e3f5e28b8550eddee10bf37a7e4e3"
+  url "https://github.com/luff-llc/devdisk/archive/refs/tags/v0.10.2.tar.gz"
+  sha256 "ca20afd707bfef21a11fcfe0de45fc200557dcf2db4fe71daf2b6bb1263c9a07"
   license "MIT"
 
   depends_on xcode: ["15.0", :build]
