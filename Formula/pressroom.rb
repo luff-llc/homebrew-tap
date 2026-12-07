@@ -1,9 +1,9 @@
 class Pressroom < Formula
   desc "Gatekeeper for the work agents run on a machine"
   homepage "https://github.com/luff-llc/pressroom"
-  url "https://github.com/luff-llc/pressroom/releases/download/v0.3.5/Pressroom-0.3.5-macOS-arm64.zip",
+  url "https://github.com/luff-llc/pressroom/releases/download/v0.3.6/Pressroom-0.3.6-macOS-arm64.zip",
       using: :nounzip
-  sha256 "dd0121f6be1a89fb6dda9accd1de16a6acfae5f523a8276f679d907fc3f76783"
+  sha256 "392cfe20fd265c79642e5f5b2507b8fc54cb7046142f512337deae33068e7cfc"
   license "Apache-2.0"
 
   depends_on arch: :arm64
