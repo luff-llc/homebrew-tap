@@ -3,7 +3,7 @@ class Pressroom < Formula
   homepage "https://github.com/luff-llc/pressroom"
   url "https://github.com/luff-llc/pressroom/releases/download/v0.3.14/Pressroom-0.3.14-macOS-arm64.zip",
       using: :nounzip
-  sha256 "b6bf1c8aa78da62febfaf19b6342f7ba4637ee7316bafadde6cdbb9be4a3b582"
+  sha256 "1acee814640b93acc1f6befc68429c4358172ffe55c1f72623e8ad3484a5c171"
   license "Apache-2.0"
 
   depends_on arch: :arm64
