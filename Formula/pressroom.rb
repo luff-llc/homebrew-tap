@@ -1,15 +1,14 @@
 class Pressroom < Formula
   desc "Gatekeeper for the work agents run on a machine"
   homepage "https://github.com/luff-llc/pressroom"
-  url "https://github.com/luff-llc/pressroom/releases/download/v0.3.2/Pressroom-0.3.2-macOS-arm64.zip",
+  url "https://github.com/luff-llc/pressroom/releases/download/v0.3.3/Pressroom-0.3.3-macOS-arm64.zip",
       using: :nounzip
-  sha256 "404ee7815f40c2af46acc74ae2749cf66851fb73c3121dd46d46e4130f5bfeb7"
+  sha256 "589cb42c0a207badbb8037ff1a3bc2e3f7cfd8084b27d8d42f1650eb36396d69"
   license "Apache-2.0"
 
   depends_on arch: :arm64
   depends_on :macos
 
-  conflicts_with "devdisk", because: "devdisk now ships inside pressroom"
 
   def install
     # ditto, not unzip: the zip keeps extended attributes as ._ entries, which unzip would

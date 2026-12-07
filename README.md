@@ -21,16 +21,16 @@ The app and CLI share one background service. You do not need both. Before remov
 
 Source, releases, compatibility notes and original attribution: [luff-llc/kvm-display-sync](https://github.com/luff-llc/kvm-display-sync). Based on AtakanMavzer's MIT-licensed engine, with its original history preserved.
 
-## devdisk
+## Pressroom
 
-CLI that explains and reclaims disk space used by local development, with a shared simulator pool for coding agents. Built from source (macOS 13+, Xcode 15+):
+Admits agent work by what the machine has free, and ships `press` (the agents' allowlist) and `devdisk` (disk cleanup and the shared simulator pool). Notarized app bundle, Apple Silicon:
 
 ```sh
-brew install luff-llc/tap/devdisk
-devdisk scan
+brew install luff-llc/tap/pressroom
+press help
 ```
 
-Source and documentation: [luff-llc/devdisk](https://github.com/luff-llc/devdisk).
+Source and documentation: [luff-llc/pressroom](https://github.com/luff-llc/pressroom).
 
 This tap is maintained by LUFF, independently of Homebrew's main repositories. Homebrew installation may request trust for this tap or package, depending on your Homebrew version.
 
